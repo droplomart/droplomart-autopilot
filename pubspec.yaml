@@ -1,0 +1,27 @@
+name: droplomart_autopilot
+description: "Droplomart Autopilot — অর্ডার, টিম ও workflow ম্যানেজমেন্ট অ্যাপ"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/office.jpg
+    - assets/icon.png
